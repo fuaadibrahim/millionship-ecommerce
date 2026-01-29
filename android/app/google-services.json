@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "231690397329",
+    "project_id": "millionship-54226",
+    "storage_bucket": "millionship-54226.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:231690397329:android:df0da5a3dc23a023e64130",
+        "android_client_info": {
+          "package_name": "com.example.million_ship"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu8JbWAjYaAw7oxkThiZjnlmDH6UdnH2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
